@@ -22,7 +22,7 @@ const dev = {
 
 ### Tech & Tools Stack
 
-![My Skills](https://go-skill-icons.vercel.app/api/icons?i=html,css,javascript,git,postman,eslint,regex,npm,tailwindcss,mongodb,nodejs,expressjs,react,github=true)
+![My Skills](https://skill-icons-v2.vercel.app/api/icons?i=react,tailwindcss,mongodb,nodejs,expressjs,gitt&perline=7&theme=dark)
 
 ---
 
