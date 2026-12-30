@@ -4,7 +4,7 @@
 **Front-End Developer**  
 Currently building responsive, pixel-perfect web interfaces  
 Focused on modern Web Architecture & Clean Code  
-Currently learning **Advanced JavaScript & TypeScript** ⚡
+
 
 ---
 
@@ -14,7 +14,7 @@ const dev = {
   role: "Front-End Developer",
   education: "Computer Engineering Student 🎓",
   location: "Shiraz, Iran 📍",
-  stack: ["HTML5", "CSS3", "JavaScript (ES6+)", "Git"]
+  stack: ["HTML5", "CSS3", "JavaScript (ES6+)", "Git" , "React"]
 };
 ```
 
@@ -22,7 +22,7 @@ const dev = {
 
 ### Tech & Tools Stack
 
-![My Skills](https://go-skill-icons.vercel.app/api/icons?i=html,css,javascript,git,postman,eslint,regex,npm,tailwindcss,mongodb,nodejs,expressjs,github=true)
+![My Skills](https://go-skill-icons.vercel.app/api/icons?i=html,css,javascript,git,postman,eslint,regex,npm,tailwindcss,mongodb,nodejs,expressjs,react,github=true)
 
 ---
 
