@@ -14,7 +14,7 @@ const dev = {
   role: "Front-End Developer",
   education: "Computer Engineering Student 🎓",
   location: "Shiraz, Iran 📍",
-  stack: ["HTML5", "CSS3", "JavaScript (ES6+)", "Git" , "React"]
+  stack: ["React" , "Tailwind" , "Node" , "Express" , "MongoDB" ,]
 };
 ```
 
